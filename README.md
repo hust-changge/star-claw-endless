@@ -4,15 +4,15 @@
 
 ## 立即试玩
 
-**手机扫码**　[直接开玩](https://starclaw-play-7k3m.deed.page/) · [彩色分享图](https://starclaw-play-7k3m.deed.page/share.png) · [纯二维码](https://starclaw-play-7k3m.deed.page/qr.png)
+**GitHub Pages**　[直接开玩](https://hust-changge.github.io/star-claw-endless/) · [彩色分享图](https://hust-changge.github.io/star-claw-endless/share.png) · [纯二维码](https://hust-changge.github.io/star-claw-endless/qr.png)
 
-<a href="https://starclaw-play-7k3m.deed.page/"><img src="play/share.png" width="264" alt="扫码进入《这也能抓？！》无尽星海"></a>
+<a href="https://hust-changge.github.io/star-claw-endless/"><img src="play/share.png" width="264" alt="扫码进入《这也能抓？！》无尽星海"></a>
 
 用手机相机扫码，首次进入可以任选一套无尽装备，点「返回」可以切回闯关。可使用手机流量或其他 Wi-Fi。存档保存在当前设备的浏览器中，换浏览器或换域名不会自动同步。
 
 **下载后离线玩**　解压仓库，双击 [play/index.html](play/index.html) 即可运行。可以直接打开 [web/index.html](web/index.html) 调试源码。两者均无需安装依赖。
 
-分享图片保存在 [play/share.png](play/share.png) 和 [play/qr.png](play/qr.png)。游戏左下角的「分享二维码」会在新标签页打开图片。
+分享图片保存在 [play/share.png](play/share.png) 和 [play/qr.png](play/qr.png)。游戏底部的「分享二维码」会在新标签页打开图片。如需找回旧网址的本地进度，请用之前的浏览器打开[备用入口](https://starclaw-play-7k3m.deed.page/)。
 
 - 在玻璃区按住左右拖动，预览本次能抓的件数和分数。松手下爪。
 - 也可以等爪子自动移动，点击黄色「下爪」按钮。按住按钮横向滑动也能调整位置。
@@ -75,6 +75,8 @@
 | `js/sound.js` | 合成音效 |
 
 在仓库根目录运行 `node build.cjs --play` 即可根据源码重新生成 `play/index.html`。整个 `play/` 目录可作为静态网站发布。保留原网址即可沿用已分享的二维码。
+
+GitHub Pages 从 `gh-pages` 分支的根目录发布。更新时，将构建后的 `play/index.html`、`play/qr.png` 和 `play/share.png` 复制到该分支根目录，保留 `.nojekyll`，提交并推送该分支。`main` 分支保留源码、测试和本地试玩版。发布后可从游戏底部打开分享图，核对扫码地址是否与本页的「直接开玩」相同。
 
 桌面导出命令会写入仓库的上一级目录。`node build.cjs` 生成 `这也能抓-试玩.html` 单文件版。`node build.cjs --mobile` 更新 `play/` 并将三个文件复制到上一级的 `sites/claw-mobile/`。这些命令只构建本地文件。
 
