@@ -1,0 +1,26 @@
+{
+  "description": "这也能抓？！ 星球抓取肉鸽小游戏",
+  "compileType": "game",
+  "appid": "touristappid",
+  "projectname": "stellar-claw",
+  "setting": {
+    "es6": true,
+    "minified": true,
+    "urlCheck": true
+  },
+  "packOptions": {
+    "ignore": [
+      { "type": "folder", "value": ".git" },
+      { "type": "folder", "value": "node_modules" },
+      { "type": "folder", "value": "play" },
+      { "type": "folder", "value": "web" },
+      { "type": "folder", "value": "tests" },
+      { "type": "file", "value": ".gitignore" },
+      { "type": "file", "value": ".gitattributes" },
+      { "type": "file", "value": "package.json" },
+      { "type": "file", "value": "package-lock.json" },
+      { "type": "file", "value": "build.cjs" },
+      { "type": "file", "value": "README.md" }
+    ]
+  }
+}

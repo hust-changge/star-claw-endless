@@ -1,0 +1,15 @@
+{
+  "name": "star-claw-endless",
+  "version": "1.0.0",
+  "private": true,
+  "description": "这也能抓？！ · 无尽星海",
+  "scripts": {
+    "build": "node build.cjs --play",
+    "test": "node tests/rules.cjs && node tests/endless.cjs && node tests/effects.cjs && node tests/wechat-smoke.cjs",
+    "test:browser": "node tests/browser.cjs"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "0.1.100",
+    "playwright": "1.62.1"
+  }
+}
